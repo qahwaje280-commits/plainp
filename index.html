@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطة التوجيه والإرشاد السنوية 2025/2026 - مدرسة ذكور مخيم عمان الإعدادية الأولى</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .school-info {
+            background-color: var(--light-color);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            background-color: var(--primary-color);
+            overflow-x: auto;
+        }
+        
+        .nav-tab {
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+            white-space: nowrap;
+            transition: background-color 0.3s;
+        }
+        
+        .nav-tab:hover, .nav-tab.active {
+            background-color: var(--secondary-color);
+        }
+        
+        .content-section {
+            display: none;
+            padding: 30px;
+        }
+        
+        .content-section.active {
+            display: block;
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .plan-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+            overflow: hidden;
+        }
+        
+        .plan-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .plan-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        
+        .plan-badge {
+            background-color: var(--accent-color);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+        
+        .plan-content {
+            padding: 20px;
+        }
+        
+        .objective-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .objective-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .objective-box {
+            padding: 15px;
+            border-radius: 6px;
+            background-color: var(--light-color);
+        }
+        
+        .objective-box h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-size: 1rem;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 5px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: right;
+            border: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: bold;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        .monthly-plan {
+            margin-top: 30px;
+        }
+        
+        .month-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .month-card {
+            background: white;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            border-top: 4px solid var(--secondary-color);
+        }
+        
+        .month-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .month-card ul {
+            padding-right: 15px;
+        }
+        
+        .month-card li {
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .learning-outcomes {
+            background-color: var(--light-color);
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        
+        .outcome-category {
+            margin-bottom: 25px;
+        }
+        
+        .outcome-category h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ccc;
+        }
+        
+        .outcome-category ul {
+            padding-right: 20px;
+        }
+        
+        .outcome-category li {
+            margin-bottom: 10px;
+            position: relative;
+        }
+        
+        .outcome-category li:before {
+            content: "•";
+            color: var(--secondary-color);
+            font-weight: bold;
+            position: absolute;
+            right: -15px;
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        .print-btn {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+        
+        .print-btn:hover {
+            background-color: #2980b9;
+        }
+        
+        /* تنسيقات وضع التحرير */
+        .edit-mode .editable {
+            border: 1px dashed #3498db;
+            padding: 2px;
+            min-height: 20px;
+        }
+        
+        .edit-mode .editable:focus {
+            outline: 2px solid #3498db;
+            background-color: #f0f8ff;
+        }
+        
+        .edit-controls {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            display: flex;
+            gap: 10px;
+        }
+        
+        .edit-btn, .save-btn, .reset-btn {
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        .save-btn {
+            background-color: var(--success-color);
+        }
+        
+        .reset-btn {
+            background-color: var(--accent-color);
+        }
+        
+        .delete-section {
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 0.8rem;
+        }
+        
+        .add-section-btn {
+            background-color: var(--success-color);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        
+        .customization-panel {
+            background-color: var(--light-color);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+        }
+        
+        .customization-panel h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="edit-controls">
+        <button class="edit-btn" onclick="toggleEditMode()">تفعيل وضع التحرير</button>
+        <button class="save-btn" onclick="saveChanges()" style="display:none;">حفظ التعديلات</button>
+        <button class="reset-btn" onclick="resetChanges()" style="display:none;">إعادة تعيين</button>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1 class="editable">خطة التوجيه والإرشاد السنوية 2025/2026</h1>
+            <p class="editable">مدرسة ذكور مخيم عمان الإعدادية الأولى</p>
+        </header>
+        
+        <div class="school-info">
+            <div class="editable">العام الدراسي: 2025/2026</div>
+            <div class="editable">إعداد: قسم التوجيه والإرشاد</div>
+        </div>
+        
+        <div class="customization-panel" style="display:none;">
+            <h3>تخصيص الخطة</h3>
+            <div class="form-group">
+                <label for="school-name">اسم المدرسة:</label>
+                <input type="text" id="school-name" value="مدرسة ذكور مخيم عمان الإعدادية الأولى">
+            </div>
+            <div class="form-group">
+                <label for="academic-year">العام الدراسي:</label>
+                <input type="text" id="academic-year" value="2025/2026">
+            </div>
+            <div class="form-group">
+                <label>الأقسام المراد إظهارها:</label>
+                <div class="checkbox-group">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="show-academic-behavioral" checked>
+                        <label for="show-academic-behavioral">المجال الأكاديمي - السلوكي</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="show-academic-emotional" checked>
+                        <label for="show-academic-emotional">المجال الأكاديمي - الانفعالي</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="show-psycho-social" checked>
+                        <label for="show-psycho-social">المجال النفسي - الاجتماعي</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="show-protection" checked>
+                        <label for="show-protection">الحماية من الإساءة</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="show-career" checked>
+                        <label for="show-career">التوجيه المهني</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="show-monthly-plan" checked>
+                        <label for="show-monthly-plan">التوزيع الشهري</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="show-learning-outcomes" checked>
+                        <label for="show-learning-outcomes">المكتسبات</label>
+                    </div>
+                </div>
+            </div>
+            <button class="save-btn" onclick="applyCustomizations()">تطبيق التخصيصات</button>
+        </div>
+        
+        <div class="nav-tabs">
+            <a href="#" class="nav-tab active" data-target="academic-behavioral">الأكاديمي - السلوكي</a>
+            <a href="#" class="nav-tab" data-target="academic-emotional">الأكاديمي - الانفعالي</a>
+            <a href="#" class="nav-tab" data-target="psycho-social">النفسي - الاجتماعي</a>
+            <a href="#" class="nav-tab" data-target="protection">الحماية من الإساءة</a>
+            <a href="#" class="nav-tab" data-target="career">التوجيه المهني</a>
+            <a href="#" class="nav-tab" data-target="monthly-plan">التوزيع الشهري</a>
+            <a href="#" class="nav-tab" data-target="learning-outcomes">المكتسبات</a>
+        </div>
+        
+        <!-- القسم الأكاديمي - السلوكي -->
+        <section id="academic-behavioral" class="content-section active">
+            <h2 class="section-title editable">المجال الأكاديمي - السلوكي</h2>
+            
+            <!-- خطة تهيئة طلبة الصف الخامس -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-title editable">تهيئة طلبة الصف الخامس للعام الدراسي الجديد</div>
+                    <div class="plan-badge editable">نمائي - علاجي</div>
+                </div>
+                <div class="plan-content">
+                    <div class="objective-container">
+                        <div class="objective-box editable">
+                            <h3 class="editable">الهدف الرئيسي</h3>
+                            <p class="editable">تنفيذ أنشطة ومشاريع نمائية تساعد الطلبة في تطورهم وتقديم خدمات استشارية إرشادية وتربوية للعاملين</p>
+                        </div>
+                        <div class="objective-box editable">
+                            <h3 class="editable">مؤشرات الأداء</h3>
+                            <ul>
+                                <li class="editable">انخفاض الشكوى من معلمي الصف الخامس</li>
+                                <li class="editable">انخفاض عدد المشكلات السلوكية بين طلاب الصف الخامس</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="editable">الجانب المحدد</th>
+                                <th class="editable">النتاجات المتوقعة</th>
+                                <th class="editable">الأساليب والأنشطة</th>
+                                <th class="editable">الفئة المستهدفة</th>
+                                <th class="editable">المشاركون</th>
+                                <th class="editable">التوقيت</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="editable">النمائي - العلاجي</td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">تحسين تكيف طلبة الصف الخامس لاستقبال العام الدراسي الجديد</li>
+                                        <li class="editable">انخفاض عدد الشكاوي من معلمي الصف الخامس</li>
+                                        <li class="editable">التزام طلاب الصف الخامس بالقوانين والقواعد المدرسية والصفية</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">إعداد البرنامج الإرشادي</li>
+                                        <li class="editable">اللقاء مع الإدارة</li>
+                                        <li class="editable">ورشة تدريبية للمعلمين حول الخصائص النمائية للصف الخامس</li>
+                                        <li class="editable">الاعداد للقاء للطلاب مع المعلمين حول أسلوب المعلم في التدريس</li>
+                                        <li class="editable">حصص توجيه جمعي لتوضيح مدونة السلوك</li>
+                                        <li class="editable">توزيع نشرات إرشادية (قواعد سير الحصص / القوانين الصفية)</li>
+                                        <li class="editable">محاضرة لأولياء الأمور</li>
+                                        <li class="editable">تقييم البرنامج</li>
+                                        <li class="editable">التقرير الختامي</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">طلاب الصف الخامس</li>
+                                        <li class="editable">الأهالي</li>
+                                        <li class="editable">معلمي الصف الخامس</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">مربو الصفوف</li>
+                                        <li class="editable">الإدارة المدرسية</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">أيلول</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+                </div>
+            </div>
+            
+            <!-- خطة تعزيز الانضباط المدرسي -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-title editable">تعزيز الانضباط المدرسي</div>
+                    <div class="plan-badge editable">نمائي</div>
+                </div>
+                <div class="plan-content">
+                    <div class="objective-container">
+                        <div class="objective-box editable">
+                            <h3 class="editable">الهدف الرئيسي</h3>
+                            <p class="editable">تنفيذ أنشطة ومشاريع نمائية تساعد الطلبة في تطورهم</p>
+                        </div>
+                        <div class="objective-box editable">
+                            <h3 class="editable">مؤشرات الأداء</h3>
+                            <ul>
+                                <li class="editable">انخفاض عدد الحالات المحولة من المعلمين بسبب مخالفات قوانين الانضباط المدرسي</li>
+                                <li class="editable">زيادة السلوكات الايجابية الممثلة لقوانين الانضباط المدرسي</li>
+                                <li class="editable">زيادة عدد الطلاب الذين يتم تكريمهم بسبب الالتزام بقوانين الانضباط الصفي</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="editable">الجانب المحدد</th>
+                                <th class="editable">النتاجات المتوقعة</th>
+                                <th class="editable">الأساليب والأنشطة</th>
+                                <th class="editable">الفئة المستهدفة</th>
+                                <th class="editable">المشاركون</th>
+                                <th class="editable">التوقيت</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="editable">النمائي</td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">تعزيز سلوكيات الانضباط المدرسي</li>
+                                        <li class="editable">انخفاض عدد المخالفات السلوكية لقوانين الانضباط</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">لقاء الإدارة والإعلان عن المشروع</li>
+                                        <li class="editable">إعداد مدونات السلوك الخاصة بالمدرسة وتوزيعها على الأهالي</li>
+                                        <li class="editable">لقاء مربي الصفوف وإعداد الاتفاقيات الصفية الخاصة بكل صف وتوزيعها وإعلانها في الصفوف</li>
+                                        <li class="editable">متابعة تفعيل وتعزيز الاتفاقيات الصفية</li>
+                                        <li class="editable">تكريم الطلاب الملتزمين</li>
+                                        <li class="editable">لقاء أولياء الأمور ومناقشة مدونات السلوك المدرسية وطريقة تفعيلها</li>
+                                        <li class="editable">متابعة الحالات الفردية</li>
+                                        <li class="editable">إعداد التقرير وختام المشروع</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">الطلاب من الصف الخامس إلى العاشر</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">الإدارة المدرسية</li>
+                                        <li class="editable">مربو الصفوف</li>
+                                        <li class="editable">لجنة الإرشاد</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">تشرين الأول</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+                </div>
+            </div>
+            
+            <button class="add-section-btn" onclick="addNewPlan('academic-behavioral')">إضافة خطة جديدة</button>
+        </section>
+        
+        <!-- القسم الأكاديمي - الانفعالي -->
+        <section id="academic-emotional" class="content-section">
+            <h2 class="section-title editable">المجال الأكاديمي - الانفعالي</h2>
+            
+            <!-- خطة الاستعداد للامتحانات وقلق الامتحان -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-title editable">الاستعداد للامتحانات وقلق الامتحان</div>
+                    <div class="plan-badge editable">وقائي - علاجي</div>
+                </div>
+                <div class="plan-content">
+                    <div class="objective-container">
+                        <div class="objective-box editable">
+                            <h3 class="editable">الهدف الرئيسي</h3>
+                            <p class="editable">تنفيذ أنشطة ومشاريع علاجية للطلبة تشمل متابعة المشكلات الفردية والجماعية</p>
+                        </div>
+                        <div class="objective-box editable">
+                            <h3 class="editable">مؤشرات الأداء</h3>
+                            <ul>
+                                <li class="editable">ارتفاع تحصيل الطلبة الذين يعانون من قلق الامتحان</li>
+                                <li class="editable">انخفاض عدد الحالات الفردية التي تعاني من قلق الامتحان</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="editable">الجانب المحدد</th>
+                                <th class="editable">النتاجات المتوقعة</th>
+                                <th class="editable">الأساليب والأنشطة</th>
+                                <th class="editable">الفئة المستهدفة</th>
+                                <th class="editable">المشاركون</th>
+                                <th class="editable">التوقيت</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="editable">الوقائي - العلاجي</td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">تحسين كفايات الطلبة حول الاستعداد للامتحان</li>
+                                        <li class="editable">خفض قلق الامتحان لدى الطلبة</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">إعداد البرنامج الإرشادي</li>
+                                        <li class="editable">تنفيذ حصص توجيه جمعي حول الاستعداد للامتحان وطرق الدراسة الصحيحة</li>
+                                        <li class="editable">تنفيذ محاضرات لأولياء الأمور حول دور الأسرة أثناء الامتحانات</li>
+                                        <li class="editable">توزيع نشرات إرشادية للأهل والطلبة للتعامل مع قلق الامتحان</li>
+                                        <li class="editable">إجراء المقابلات الفردية</li>
+                                        <li class="editable">دراسة الحالات الفردية</li>
+                                        <li class="editable">تقييم البرنامج</li>
+                                        <li class="editable">التقرير الختامي</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">طلاب المرحلة الابتدائية والإعدادية</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">لجنة الإرشاد المدرسية</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">كانون الأول - أيار</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+                </div>
+            </div>
+            
+            <button class="add-section-btn" onclick="addNewPlan('academic-emotional')">إضافة خطة جديدة</button>
+        </section>
+        
+        <!-- القسم النفسي - الاجتماعي -->
+        <section id="psycho-social" class="content-section">
+            <h2 class="section-title editable">المجال النفسي - الاجتماعي</h2>
+            
+            <!-- خطة التواصل الإيجابي بين الأهل والأبناء -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-title editable">التواصل الإيجابي بين الأهل والأبناء</div>
+                    <div class="plan-badge editable">نمائي</div>
+                </div>
+                <div class="plan-content">
+                    <div class="objective-container">
+                        <div class="objective-box editable">
+                            <h3 class="editable">الهدف الرئيسي</h3>
+                            <p class="editable">تنفيذ أنشطة لرفع كفايات ووعي المجتمع المحلي في كيفية التواصل الإيجابي مع أبنائهم</p>
+                        </div>
+                        <div class="objective-box editable">
+                            <h3 class="editable">مؤشرات الأداء</h3>
+                            <ul>
+                                <li class="editable">انخفاض نسبة الصدام بين الأهل والأبناء</li>
+                                <li class="editable">انخفاض عدد حالات الصدام بين المعلم والطالب</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="editable">الجانب المحدد</th>
+                                <th class="editable">النتاجات المتوقعة</th>
+                                <th class="editable">الأساليب والأنشطة</th>
+                                <th class="editable">الفئة المستهدفة</th>
+                                <th class="editable">المشاركون</th>
+                                <th class="editable">التوقيت</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="editable">النمائي</td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">رفع كفايات الأهل في التعامل مع أبنائهم حسب خصائص النمائية</li>
+                                        <li class="editable">رفع وعي الطالب بالخصائص النمائية للمرحلة العمرية التي يمر بها</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">إعداد البرنامج الإرشادي</li>
+                                        <li class="editable">تنفيذ ورشات تدريبية لأولياء الأمور عن الخصائص النمائية لأبنائهم</li>
+                                        <li class="editable">توزيع نشرات حول الخصائص النمائية للمراحل العمرية المختلفة</li>
+                                        <li class="editable">تفعيل الإذاعة المدرسية للتوعية بالخصائص النمائية لكل مرحلة عمرية</li>
+                                        <li class="editable">تقييم البرنامج</li>
+                                        <li class="editable">التقرير الختامي</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">أولياء أمور الطلبة</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">الإدارة المدرسية</li>
+                                        <li class="editable">لجنة الإرشاد</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">أيلول</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+                </div>
+            </div>
+            
+            <button class="add-section-btn" onclick="addNewPlan('psycho-social')">إضافة خطة جديدة</button>
+        </section>
+        
+        <!-- الحماية من الإساءة -->
+        <section id="protection" class="content-section">
+            <h2 class="section-title editable">الحماية من الإساءة</h2>
+            
+            <!-- خطة حماية الطفل من الإساءة -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-title editable">حماية الطفل من الإساءة</div>
+                    <div class="plan-badge editable">وقائي - علاجي</div>
+                </div>
+                <div class="plan-content">
+                    <div class="objective-container">
+                        <div class="objective-box editable">
+                            <h3 class="editable">الهدف الرئيسي</h3>
+                            <p class="editable">تصميم وتنفيذ برنامج إرشادي حول حماية الطفل من الإساءة</p>
+                        </div>
+                        <div class="objective-box editable">
+                            <h3 class="editable">مؤشرات الأداء</h3>
+                            <ul>
+                                <li class="editable">التبليغ عن حالات التحرش الجنسي عند حدوثها وعدم إخفائها</li>
+                                <li class="editable">إجراء المقابلات الإرشادية اللازمة</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="editable">الجانب المحدد</th>
+                                <th class="editable">النتاجات المتوقعة</th>
+                                <th class="editable">الأساليب والأنشطة</th>
+                                <th class="editable">الفئة المستهدفة</th>
+                                <th class="editable">المشاركون</th>
+                                <th class="editable">التوقيت</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="editable">الوقائي - العلاجي</td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">رفع وعي الطلبة والمعلمين والمجتمع المحلي بمفهوم التحرش</li>
+                                        <li class="editable">التعرف على الأسباب وكيفية الاستدلال على التحرش</li>
+                                        <li class="editable">التوعية بكيفية التعامل مع حالات التحرش عند حدوثها</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">إعداد البرنامج الإرشادي</li>
+                                        <li class="editable">إعداد المواد التدريبية</li>
+                                        <li class="editable">تنفيذ حصص توجيه جمعي للطلبة وذلك من خلال عرض الأفلام ذات العلاقة بالموضوع "خلي بالك" من الصف الأول حتى الثالث</li>
+                                        <li class="editable">تنفيذ محاضرات للمجتمع المحلي عن مفهوم التحرش الجنسي وكيفية الاستدلال عليه والحماية منه</li>
+                                        <li class="editable">توزيع بروشورات</li>
+                                        <li class="editable">تقييم البرنامج</li>
+                                        <li class="editable">التقرير الختامي</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">المجتمع المحلي والطلبة</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">لجنة الإرشاد</li>
+                                        <li class="editable">معلمو الحلقة</li>
+                                        <li class="editable">معلم الحاسوب</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">أيلول - تشرين الثاني</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+                </div>
+            </div>
+            
+            <button class="add-section-btn" onclick="addNewPlan('protection')">إضافة خطة جديدة</button>
+        </section>
+        
+        <!-- التوجيه المهني -->
+        <section id="career" class="content-section">
+            <h2 class="section-title editable">التوجيه المهني</h2>
+            
+            <!-- خطة التوجيه المهني للصف التاسع -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-title editable">التوجيه المهني للصف التاسع</div>
+                    <div class="plan-badge editable">نمائي</div>
+                </div>
+                <div class="plan-content">
+                    <div class="objective-container">
+                        <div class="objective-box editable">
+                            <h3 class="editable">الهدف الرئيسي</h3>
+                            <p class="editable">تنفيذ أنشطة ومشاريع نمائية تساعد الطلبة في تطورهم</p>
+                        </div>
+                        <div class="objective-box editable">
+                            <h3 class="editable">مؤشرات الأداء</h3>
+                            <ul>
+                                <li class="editable">تعبئة نماذج خيارات العاشر</li>
+                                <li class="editable">تحديد الطلبة للتخصصات والمهن ومتطلباتها لتحديد ما يناسب ميولهم</li>
+                                <li class="editable">تنظيم زيارات لمؤسسات المجتمع المحلي من خلال المدرسة</li>
+                                <li class="editable">دعوة المدرسة لخبراء ومختصين في مجالات عمل متنوعة</li>
+                                <li class="editable">وعي طلاب الصف التاسع بمفاهيم مهنة المستقبل</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="editable">الجانب المحدد</th>
+                                <th class="editable">النتاجات المتوقعة</th>
+                                <th class="editable">الأساليب والأنشطة</th>
+                                <th class="editable">الفئة المستهدفة</th>
+                                <th class="editable">المشاركون</th>
+                                <th class="editable">التوقيت</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="editable">النمائي</td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">رفع وعي طلاب الصف التاسع بمفهوم مهنة المستقبل</li>
+                                        <li class="editable">زيادة وعي الطلاب بميولهم المهنية ومدى ملاءمتها لمهنة المستقبل وقدرتهم على اتخاذ القرار ووعيهم بمسارات التعليم للطلبة بعد الصف العاشر</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">إعداد البرنامج الإرشادي</li>
+                                        <li class="editable">جمع المادة العلمية والنشرات التي توضح أنواع التعليم المهني في المدارس بعد الصف العاشر</li>
+                                        <li class="editable">تنفيذ حصص توجيه جمعي حول كيفية اتخاذ القرار</li>
+                                        <li class="editable">تنفيذ حصص توجيه جمعي حول الاستدلال عن الميول المهنية وكيفية اختيار مهنة المستقبل (الصف التاسع والعاشر)</li>
+                                        <li class="editable">توزيع نشرات حول التخصصات المطلوبة في المجتمع</li>
+                                        <li class="editable">تنفيذ زيارات ميدانية</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">طلاب الصف التاسع والعاشر</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">المرشد المدرسي</li>
+                                        <li class="editable">خبراء من المجتمع المحلي أو مؤسسات متخصصة</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">تشرين الثاني - نيسان</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+                </div>
+            </div>
+            
+            <button class="add-section-btn" onclick="addNewPlan('career')">إضافة خطة جديدة</button>
+        </section>
+        
+        <!-- التوزيع الشهري -->
+        <section id="monthly-plan" class="content-section">
+            <h2 class="section-title editable">توزيع مشاريع الخطة السنوية للتوجيه والإرشاد على أشهر السنة</h2>
+            <p class="subtitle editable">للعام الدراسي 2025/2026</p>
+            
+            <div class="monthly-plan">
+                <div class="month-grid">
+                    <div class="month-card editable">
+                        <h4 class="editable">أيلول</h4>
+                        <ul>
+                            <li class="editable">الرعاية الوالدية</li>
+                            <li class="editable">تهيئة طلبة الصف الخامس للعام الدراسي الجديد</li>
+                            <li class="editable">الانضباط المدرسي</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="month-card editable">
+                        <h4 class="editable">تشرين أول</h4>
+                        <ul>
+                            <li class="editable">الدافعية</li>
+                            <li class="editable">الحماية من الإساءة الجنسية</li>
+                            <li class="editable">الانضباط المدرسي</li>
+                            <li class="editable">مهارات الاتصال والتواصل الإيجابي</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="month-card editable">
+                        <h4 class="editable">تشرين ثاني</h4>
+                        <ul>
+                            <li class="editable">التأخير المتكرر</li>
+                            <li class="editable">الزواج المبكر</li>
+                            <li class="editable">مهارات الاتصال والتواصل الإيجابي</li>
+                            <li class="editable">التوجيه المهني للصف التاسع</li>
+                            <li class="editable">حملة الـ 16 يوم / GBV</li>
+                            <li class="editable">الإنترنت الآمن</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="month-card editable">
+                        <h4 class="editable">كانون أول</h4>
+                        <ul>
+                            <li class="editable">مهارات الاتصال والتواصل الإيجابي</li>
+                            <li class="editable">طرق الدراسة الصحيحة والاستعداد للامتحانات</li>
+                            <li class="editable">حملة الـ 16 يوم / GBV</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="month-card editable">
+                        <h4 class="editable">شباط</h4>
+                        <ul>
+                            <li class="editable">الدافعية</li>
+                            <li class="editable">دعم نفسي للمعرضين لخطر التسرب (المكملين)</li>
+                            <li class="editable">مهارات الاتصال والتواصل الإيجابي</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="month-card editable">
+                        <h4 class="editable">آذار</h4>
+                        <ul>
+                            <li class="editable">التوجيه المهني للصف العاشر</li>
+                            <li class="editable">المهارات الحياتية / الاتصال والتواصل الإيجابي</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="month-card editable">
+                        <h4 class="editable">نيسان</h4>
+                        <ul>
+                            <li class="editable">التوجيه المهني للصف العاشر</li>
+                            <li class="editable">مهارات الاتصال والتواصل الإيجابي</li>
+                            <li class="editable">الاستعداد للامتحانات وطرق الدراسة الصحيحة</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="month-card editable">
+                        <h4 class="editable">أيار</h4>
+                        <ul>
+                            <li class="editable">طرق الدراسة الصحيحة والاستعداد للامتحانات</li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+            </div>
+        </section>
+        
+        <!-- المكتسبات -->
+        <section id="learning-outcomes" class="content-section">
+            <h2 class="section-title editable">صحائف التعلم والمكتسبات</h2>
+            
+            <div class="learning-outcomes">
+                <div class="outcome-category editable">
+                    <h3 class="editable">أولاً: المكتسبات الشخصية من الدورة</h3>
+                    <ul>
+                        <li class="editable">تعمقت مهاراتي في فهم حاجات الطلاب النفسية والاجتماعية بشكل أعمق ودقيق</li>
+                        <li class="editable">تعلمت أساليب جديدة في إدارة المقابلات الإرشادية الفردية والجماعية بشكل مهني ومنهجي</li>
+                        <li class="editable">طورت قدرتي على قراءة وفهم مؤشرات الخطورة النفسية والسلوكية لدى الطلبة</li>
+                    </ul>
+                </div>
+                
+                <div class="outcome-category editable">
+                    <h3 class="editable">ثانياً: أثر الدورة على العمل الإرشادي مع الطلاب</h3>
+                    <ul>
+                        <li class="editable">تمكنت من تنفيذ برامج توعية للطلاب حول التنمر، الضغوط الدراسية، مهارات التواصل، وإدارة الوقت</li>
+                        <li class="editable">ساعدتني الأدوات التي تعلمتها في الدورة على اكتشاف حالات بحاجة لمتابعة متقدمة وتحويلها للجهات المختصة مبكراً</li>
+                        <li class="editable">لاحظت تحسناً في علاقة الطلاب بالمرشد وثقتهم في التعبير عن مشكلاتهم</li>
+                        <li class="editable">ساهمت في تفعيل برامج الدعم النفسي الجماعي خلال فترات الامتحانات</li>
+                    </ul>
+                </div>
+                
+                <div class="outcome-category editable">
+                    <h3 class="editable">ثالثاً: أثر الدورة على النمو المهني والشخصي</h3>
+                    <ul>
+                        <li class="editable">زادت ثقتي في التخطيط وتنفيذ خطة إرشادية سنوية متكاملة</li>
+                        <li class="editable">أصبحت قادراً على تصميم نشرات توعوية وورش عمل تدريبية للمعلمين والطلاب والأهالي</li>
+                        <li class="editable">تطورت مهاراتي في التفكير التحليلي وملاحظة التفاصيل الصغيرة المؤثرة في العمل الإرشادي</li>
+                        <li class="editable">اكتسبت القدرة على إدارة الأزمات الطلابية بحكمة ومرونة مهنية عالية</li>
+                    </ul>
+                </div>
+                
+                <div class="outcome-category editable">
+                    <h3 class="editable">رابعاً: أهم الممارسات التطبيقية التي نفذتها بعد الدورة</h3>
+                    <ul>
+                        <li class="editable">إرسال نشرات إرشادية دورية عبر تطبيق الواتساب</li>
+                        <li class="editable">تعليق نشرات توعوية على لوحات المدرسة</li>
+                        <li class="editable">تنفيذ برامج إذاعية مدرسية ذات محتوى إرشادي</li>
+                        <li class="editable">إجراء لقاءات استشارية فردية مع المعلمين لدعم حالات طلابية</li>
+                    </ul>
+                </div>
+                
+                <div class="outcome-category editable">
+                    <h3 class="editable">خامساً: التوصيات المستقبلية</h3>
+                    <ul>
+                        <li class="editable">استمرار عقد دورات متقدمة في مجالات الإرشاد النفسي التربوي</li>
+                        <li class="editable">العمل على تفعيل فرق دعم نفسي طارئ في المدرسة</li>
+                        <li class="editable">تطوير أدوات تقييم الأداء المهني للمرشدين لمواكبة الممارسات الحديثة</li>
+                    </ul>
+                </div>
+                <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+            </div>
+        </section>
+        
+        <footer>
+            <p class="editable">مدرسة ذكور مخيم عمان الإعدادية الأولى - قسم التوجيه والإرشاد</p>
+            <p class="editable">العام الدراسي 2025/2026</p>
+            <a href="#" class="print-btn" onclick="window.print()">طباعة الخطة</a>
+        </footer>
+    </div>
+
+    <script>
+        // حالة التحرير
+        let isEditMode = false;
+        
+        // التنقل بين الأقسام
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.nav-tab');
+            const sections = document.querySelectorAll('.content-section');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // إزالة النشاط من جميع الألسنة والأقسام
+                    tabs.forEach(t => t.classList.remove('active'));
+                    sections.forEach(s => s.classList.remove('active'));
+                    
+                    // إضافة النشاط لللسنة المختارة والقسم المقابل
+                    this.classList.add('active');
+                    const targetId = this.getAttribute('data-target');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+            
+            // تحميل التعديلات المحفوظة إن وجدت
+            loadSavedChanges();
+        });
+        
+        // تفعيل/إلغاء وضع التحرير
+        function toggleEditMode() {
+            isEditMode = !isEditMode;
+            const editables = document.querySelectorAll('.editable');
+            const editBtn = document.querySelector('.edit-btn');
+            const saveBtn = document.querySelector('.save-btn');
+            const resetBtn = document.querySelector('.reset-btn');
+            const customizationPanel = document.querySelector('.customization-panel');
+            const deleteButtons = document.querySelectorAll('.delete-section');
+            const addButtons = document.querySelectorAll('.add-section-btn');
+            
+            if (isEditMode) {
+                document.body.classList.add('edit-mode');
+                editables.forEach(el => {
+                    el.setAttribute('contenteditable', 'true');
+                });
+                editBtn.textContent = 'إلغاء وضع التحرير';
+                saveBtn.style.display = 'inline-block';
+                resetBtn.style.display = 'inline-block';
+                customizationPanel.style.display = 'block';
+                deleteButtons.forEach(btn => btn.style.display = 'block');
+                addButtons.forEach(btn => btn.style.display = 'block');
+            } else {
+                document.body.classList.remove('edit-mode');
+                editables.forEach(el => {
+                    el.removeAttribute('contenteditable');
+                });
+                editBtn.textContent = 'تفعيل وضع التحرير';
+                saveBtn.style.display = 'none';
+                resetBtn.style.display = 'none';
+                customizationPanel.style.display = 'none';
+                deleteButtons.forEach(btn => btn.style.display = 'none');
+                addButtons.forEach(btn => btn.style.display = 'none');
+            }
+        }
+        
+        // حفظ التعديلات في التخزين المحلي
+        function saveChanges() {
+            const editables = document.querySelectorAll('.editable');
+            const changes = {};
+            
+            editables.forEach((el, index) => {
+                changes[`editable-${index}`] = el.innerHTML;
+            });
+            
+            localStorage.setItem('guidancePlanChanges', JSON.stringify(changes));
+            alert('تم حفظ التعديلات بنجاح!');
+        }
+        
+        // تحميل التعديلات المحفوظة
+        function loadSavedChanges() {
+            const savedChanges = localStorage.getItem('guidancePlanChanges');
+            
+            if (savedChanges) {
+                const changes = JSON.parse(savedChanges);
+                const editables = document.querySelectorAll('.editable');
+                
+                editables.forEach((el, index) => {
+                    if (changes[`editable-${index}`]) {
+                        el.innerHTML = changes[`editable-${index}`];
+                    }
+                });
+            }
+        }
+        
+        // إعادة تعيين التعديلات
+        function resetChanges() {
+            if (confirm('هل أنت متأكد من إعادة تعيين جميع التعديلات؟')) {
+                localStorage.removeItem('guidancePlanChanges');
+                location.reload();
+            }
+        }
+        
+        // حذف قسم
+        function deleteSection(button) {
+            const section = button.closest('.plan-card, .month-card, .outcome-category');
+            if (section && confirm('هل أنت متأكد من حذف هذا القسم؟')) {
+                section.remove();
+            }
+        }
+        
+        // إضافة خطة جديدة
+        function addNewPlan(sectionId) {
+            const section = document.getElementById(sectionId);
+            const newPlan = document.createElement('div');
+            newPlan.className = 'plan-card';
+            newPlan.innerHTML = `
+                <div class="plan-header">
+                    <div class="plan-title editable">عنوان الخطة الجديدة</div>
+                    <div class="plan-badge editable">نوع البرنامج</div>
+                </div>
+                <div class="plan-content">
+                    <div class="objective-container">
+                        <div class="objective-box editable">
+                            <h3 class="editable">الهدف الرئيسي</h3>
+                            <p class="editable">أدخل الهدف الرئيسي هنا...</p>
+                        </div>
+                        <div class="objective-box editable">
+                            <h3 class="editable">مؤشرات الأداء</h3>
+                            <ul>
+                                <li class="editable">مؤشر الأداء الأول</li>
+                                <li class="editable">مؤشر الأداء الثاني</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="editable">الجانب المحدد</th>
+                                <th class="editable">النتاجات المتوقعة</th>
+                                <th class="editable">الأساليب والأنشطة</th>
+                                <th class="editable">الفئة المستهدفة</th>
+                                <th class="editable">المشاركون</th>
+                                <th class="editable">التوقيت</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="editable">الجانب</td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">النتاج المتوقع الأول</li>
+                                        <li class="editable">النتاج المتوقع الثاني</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">النشاط الأول</li>
+                                        <li class="editable">النشاط الثاني</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">الفئة المستهدفة</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">
+                                    <ul>
+                                        <li class="editable">المشاركون</li>
+                                    </ul>
+                                </td>
+                                <td class="editable">التوقيت</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button class="delete-section" onclick="deleteSection(this)">حذف هذا القسم</button>
+                </div>
+            `;
+            
+            section.insertBefore(newPlan, section.querySelector('.add-section-btn'));
+            
+            // إذا كان وضع التحرير مفعل، اجعل العناصر الجديدة قابلة للتحرير
+            if (isEditMode) {
+                const newEditables = newPlan.querySelectorAll('.editable');
+                newEditables.forEach(el => {
+                    el.setAttribute('contenteditable', 'true');
+                });
+            }
+        }
+        
+        // تطبيق التخصيصات
+        function applyCustomizations() {
+            const schoolName = document.getElementById('school-name').value;
+            const academicYear = document.getElementById('academic-year').value;
+            
+            // تحديث اسم المدرسة والعام الدراسي
+            document.querySelector('header p').textContent = schoolName;
+            document.querySelector('.school-info div:first-child').textContent = `العام الدراسي: ${academicYear}`;
+            
+            // إظهار/إخفاء الأقسام بناءً على الاختيارات
+            const sections = [
+                { id: 'academic-behavioral', checkbox: 'show-academic-behavioral' },
+                { id: 'academic-emotional', checkbox: 'show-academic-emotional' },
+                { id: 'psycho-social', checkbox: 'show-psycho-social' },
+                { id: 'protection', checkbox: 'show-protection' },
+                { id: 'career', checkbox: 'show-career' },
+                { id: 'monthly-plan', checkbox: 'show-monthly-plan' },
+                { id: 'learning-outcomes', checkbox: 'show-learning-outcomes' }
+            ];
+            
+            sections.forEach(section => {
+                const isChecked = document.getElementById(section.checkbox).checked;
+                const navTab = document.querySelector(`.nav-tab[data-target="${section.id}"]`);
+                
+                if (isChecked) {
+                    navTab.style.display = 'block';
+                } else {
+                    navTab.style.display = 'none';
+                    document.getElementById(section.id).classList.remove('active');
+                    
+                    // إذا كان القسم المخفي هو النشط، قم بتفعيل قسم آخر
+                    if (document.getElementById(section.id).classList.contains('active')) {
+                        const firstVisibleTab = document.querySelector('.nav-tab[style=""]') || 
+                                               document.querySelector('.nav-tab:not([style*="display: none"])');
+                        if (firstVisibleTab) {
+                            firstVisibleTab.click();
+                        }
+                    }
+                }
+            });
+            
+            alert('تم تطبيق التخصيصات بنجاح!');
+        }
+    </script>
+</body>
+</html>
